@@ -1,0 +1,11 @@
+name = input("enter your name: ")
+age = int(input("enter your age: "))
+city = input("enter your city: ")
+favourite_subject = input("enter your favourite subject: ")
+birth_year = 2024 - age
+print("PERSONAL PROFILE CARD")
+print(f"Name\t\t :{name}")
+print(f"Age\t\t : {age}")
+print(f"City\t\t: {city}")
+print(f"Favourite Subject:{favourite_subject}")
+print(f"Birth year\t:{birth_year}")
